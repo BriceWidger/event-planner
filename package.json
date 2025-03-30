@@ -14,7 +14,7 @@
     "@react-google-maps/api": "^2.20.5",
     "bootstrap": "^5.3.3",
     "bootstrap-icons": "^1.11.3",
-    "jspdf": "^2.5.2",
+    "jspdf": "^2.5.1",
     "jspdf-autotable": "^3.5.28",
     "qrcode": "^1.5.4",
     "react-bootstrap": "^2.10.6",
