@@ -28,9 +28,13 @@ const DetailsOrderSummary = ({ ticketQuantity, ticketAmount }) => {
             <tr style={{ borderTop: "1px solid #ccc" }}>
               <td
                 className="ticket-quantity text-center pt-3 pb-4"
-                style={{ backgroundColor: "#f8f9fc" }}
+                style={{
+                  backgroundColor: "#f8f9fc",
+                  verticalAlign: "middle",
+                  padding: "10px",
+                }}
               >
-                <h5>
+                <h5 style={{ marginBottom: 0 }}>
                   <span
                     className="ticket-quantity"
                     style={{ fontSize: "20px", fontWeight: "700" }}
@@ -41,7 +45,11 @@ const DetailsOrderSummary = ({ ticketQuantity, ticketAmount }) => {
               </td>
               <td
                 className="text-center pt-3 pb-4"
-                style={{ backgroundColor: "#f8f9fc" }}
+                style={{
+                  backgroundColor: "#f8f9fc",
+                  verticalAlign: "middle",
+                  padding: "10px",
+                }}
               >
                 <h5
                   style={{
@@ -56,7 +64,11 @@ const DetailsOrderSummary = ({ ticketQuantity, ticketAmount }) => {
               </td>
               <td
                 className="text-end pt-3 pb-4"
-                style={{ backgroundColor: "#f8f9fc" }}
+                style={{
+                  backgroundColor: "#f8f9fc",
+                  verticalAlign: "middle",
+                  padding: "10px",
+                }}
               >
                 <span
                   className="ticket-amount"

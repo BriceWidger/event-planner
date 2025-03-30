@@ -26,7 +26,12 @@ const DetailsOrderSummaryDropdown = ({ ticketQuantity, ticketAmount }) => {
                 <h5 style={{ marginBottom: 0 }}>
                   <span
                     className="ticket-quantity"
-                    style={{ fontSize: "20px", fontWeight: "700" }}
+                    style={{
+                      fontSize: "20px",
+                      fontWeight: "700",
+                      position: "relative",
+                      top: "-1px",
+                    }}
                   >
                     {ticketQuantity}
                   </span>
