@@ -124,8 +124,7 @@ const OrderNumber = ({
           color: "#555",
         }}
       >
-        Thank you for your response. Your response has been sent to the event
-        organizer.
+        This is a demo. Your response has not been sent to an event organizer.
       </p>
       <div
         className="ticket-container"
@@ -206,7 +205,7 @@ const OrderNumber = ({
                   fontWeight: 400,
                 }}
               >
-                We've also emailed these tickets to {email}.
+                Tickets are not emailed in this demo.
               </p>
             </div>
           </div>
