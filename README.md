@@ -1,8 +1,18 @@
 # Event Planner
 
-A React and JavaScript event registration demo with ticket selection, attendee details, an order summary, and downloadable PDF tickets.
+A React and JavaScript event-registration demo with dynamic ticket pricing, form validation, QR ticket generation, PDF export, and venue maps.
 
 **Live demo:** https://event-planner-navy.vercel.app
+
+## Features
+
+- Multi-step ticket selection, attendee intake, and confirmation workflow
+- Real-time pricing and order summaries
+- Client-side validation for required attendee details
+- QR code generation for tickets
+- Client-side PDF ticket rendering with jsPDF
+- Interactive venue/location map display
+- Responsive Bootstrap interface
 
 ## Try it
 
@@ -12,17 +22,23 @@ A React and JavaScript event registration demo with ticket selection, attendee d
 
 This is a client-side demo: it does not submit a registration to an organizer or email tickets.
 
-## Built with
+## Tech Stack
 
-- React, React Router, JavaScript, and Bootstrap
-- React Hook Form for the attendee form
-- jsPDF and QRCode for client-side ticket generation
+- React 18
+- JavaScript
+- React Router
+- Bootstrap and React Bootstrap
+- React Hook Form
+- jsPDF and jsPDF AutoTable
+- QRCode
+- Google Maps API
+- Vercel
 
-## Run locally
+## Run Locally
 
 ```bash
 npm install
 npm start
 ```
 
-The development server opens at http://localhost:3000.
+The development server opens at `http://localhost:3000/`.
