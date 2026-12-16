@@ -1,6 +1,6 @@
 import React from "react";
 import { jsPDF } from "jspdf";
-import "jspdf-autotable";
+import { autoTable } from "jspdf-autotable";
 import QRCode from "qrcode";
 import "bootstrap-icons/font/bootstrap-icons.css";
 
@@ -61,7 +61,7 @@ const OrderNumber = ({
       { align: "center" }
     );
 
-    doc.autoTable({
+    autoTable(doc, {
       startY: qrCodeY + 120,
       margin: { left: containerX + 20, right: containerX + 20 },
       head: [["Attendee", "Price", "Type"]],
