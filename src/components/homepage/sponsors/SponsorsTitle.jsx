@@ -11,7 +11,6 @@ const SponsorsTitle = () => {
           fontWeight: "400",
           margin: "0 0 16px 0",
           lineHeight: "110%",
-          wordBreak: "break-all",
         }}
       >
         Sponsors

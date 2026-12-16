@@ -17,7 +17,6 @@ const FooterContent = () => {
                 fonStFamily: "'Nunito Sans', sans-serif",
                 color: "#888",
                 opacity: "0.8",
-                wordBreak: "break-all",
                 maxWidth: "750px",
               }}
             >

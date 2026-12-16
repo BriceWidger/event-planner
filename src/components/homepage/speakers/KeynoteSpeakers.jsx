@@ -92,7 +92,6 @@ const KeynoteSpeakers = () => (
           <div
             className="col-md-8 col-lg-6 mx-auto text-center"
             style={{
-              wordBreak: "break-all",
               padding: "0 20px",
               marginTop: "64px",
               width: "100%",

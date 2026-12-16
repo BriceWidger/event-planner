@@ -43,7 +43,6 @@ const DontMissOut = () => {
           className="text-center text-white"
           style={{
             padding: "0 20px",
-            wordBreak: "break-all",
             flexGrow: 1,
           }}
         >
@@ -54,17 +53,11 @@ const DontMissOut = () => {
               fontFamily: "'Unna', serif",
               fontWeight: 400,
               lineHeight: "110%",
-              wordBreak: "break-all",
             }}
           >
             Don't miss out.
           </h1>
-          <p
-            className="text-opacity-50 mt-3 mb-4"
-            style={{
-              wordBreak: "break-all",
-            }}
-          >
+          <p className="text-opacity-50 mt-3 mb-4">
             Register by {getDynamicDate()}. We look forward to seeing you there.
           </p>
           <RegisterNowButton />

@@ -8,7 +8,6 @@ const Speaker = ({ imageSrc, name, role, info }) => (
     style={{
       padding: "0 15px",
       margin: "0 auto",
-      wordBreak: "break-all",
     }}
   >
     <img

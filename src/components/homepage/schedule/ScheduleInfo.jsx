@@ -14,7 +14,6 @@ const ScheduleInfo = ({ time, title, description, style }) => {
           lineHeight: "110%",
           color: "#3d6889",
           fontFamily: "'Poppins', sans-serif",
-          wordBreak: "break-all",
         }}
       >
         {time}

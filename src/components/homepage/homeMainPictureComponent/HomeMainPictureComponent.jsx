@@ -1,11 +1,6 @@
 import React from "react";
-import styled from "styled-components";
 import RegisterNowButton from "../RegisterNowButton";
 import "./HomeMainPictureComponent.css";
-
-const BreakAllContainer = styled.div`
-  word-break: break-all;
-`;
 
 export const getDynamicDate = () => {
   const now = new Date();
@@ -47,7 +42,7 @@ const HomeMainPictureComponent = () => {
             zIndex: -1,
           }}
         />
-        <BreakAllContainer
+        <div
           className="AnnualConferenceMainContainer-outer content-block-content position-relative text-center d-flex justify-content-center align-items-center"
           style={{
             width: "100%",
@@ -64,10 +59,11 @@ const HomeMainPictureComponent = () => {
               display: "flex",
               flexDirection: "column",
               alignItems: "center",
+              width: "100%",
             }}
           >
             <div
-              className="d-flex flex-column justify-content-center align-items-center"
+              className="d-flex flex-column justify-content-center align-items-center w-100"
               style={{
                 display: "flex",
                 flexDirection: "column",
@@ -75,11 +71,11 @@ const HomeMainPictureComponent = () => {
               }}
             >
               <h1
+                className="annual-conference-title"
                 style={{
                   color: "#ffffff",
                   margin: 0,
                   fontWeight: 400,
-                  fontSize: "80px",
                   lineHeight: "110%",
                   textAlign: "center",
                 }}
@@ -109,7 +105,7 @@ const HomeMainPictureComponent = () => {
               <RegisterNowButton />
             </div>
           </div>
-        </BreakAllContainer>
+        </div>
       </div>
     </div>
   );

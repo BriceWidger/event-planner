@@ -36,7 +36,6 @@ const Schedule = () => {
               marginBottom: "30px",
               paddingLeft: "12px",
               paddingRight: "12px",
-              wordBreak: "break-all",
               "@media (min-width: 768px)": {
                 fontSize: "64px",
               },

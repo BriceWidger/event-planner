@@ -12,7 +12,6 @@ const NewsHeader = () => {
             fontWeight: 400,
             margin: 0,
             lineHeight: "110%",
-            wordBreak: "break-all",
           }}
           className="mb-4"
         >
@@ -26,7 +25,6 @@ const NewsHeader = () => {
             lineHeight: "150%",
             fontFamily: "'Nunito Sans', sans-serif",
             textAlign: "center",
-            wordBreak: "break-all",
           }}
           className="mb-5"
         >
@@ -38,7 +36,6 @@ const NewsHeader = () => {
               lineHeight: "150%",
               fontFamily: "'Nunito Sans', sans-serif",
               textAlign: "center",
-              wordBreak: "break-all",
             }}
           >
             Cras posuere non dui eu tincidunt. Maecenas congue dignissim tortor,

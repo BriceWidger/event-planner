@@ -12,13 +12,10 @@ const FooterCopyright = () => {
         lineHeight: "150%",
         fontFamily: "'Nunito Sans', sans-serif",
         paddingTop: "100px",
-        wordBreak: "break-all",
       }}
     >
       &copy; {currentYear}. All Rights Reserved. <br />
-      <span style={{ wordBreak: "break-all" }}>
-        Event website powered by Brice Widger
-      </span>
+      <span>Event website powered by Brice Widger</span>
     </p>
   );
 };
