@@ -36,6 +36,8 @@ This is a client-side demo: it does not submit a registration to an organizer or
 
 ## Run Locally
 
+Node.js 20 or later is required.
+
 ```bash
 npm install
 npm start
