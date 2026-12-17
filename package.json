@@ -14,13 +14,13 @@
     "@react-google-maps/api": "^2.20.5",
     "bootstrap": "^5.3.3",
     "bootstrap-icons": "^1.11.3",
-    "jspdf": "^2.5.1",
-    "jspdf-autotable": "^3.5.28",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.7",
     "qrcode": "^1.5.4",
     "react-bootstrap": "^2.10.6",
     "react-hook-form": "^7.54.2",
     "react-responsive": "^10.0.0",
-    "react-router-dom": "^6.4.2",
+    "react-router-dom": "^7.18.8",
     "styled-components": "^6.1.14"
   },
   "browserslist": {
@@ -36,6 +36,7 @@
     ]
   },
   "devDependencies": {
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
     "@babel/preset-react": "^7.26.3",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
@@ -43,5 +44,8 @@
     "react-dom": "^18.3.1",
     "react-scripts": "^5.0.1",
     "typescript": "^4.9.5"
+  },
+  "overrides": {
+    "websocket-driver": "0.8.3"
   }
 }
