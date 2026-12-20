@@ -10,7 +10,7 @@ const HomeNavbar = () => {
     <nav
       className="navbar navbar-expand-lg"
       style={{
-        width: "100vw",
+        width: "100%",
         paddingLeft: "10px",
         paddingRight: "10px",
         position: "absolute",

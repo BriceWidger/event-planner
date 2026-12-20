@@ -15,13 +15,11 @@ const Speaker = ({ imageSrc, name, role, info }) => (
       src={imageSrc}
       alt={name}
       style={{
-        width: "274px",
-        height: "274px",
         borderRadius: "50%",
         display: "block",
-        width: "100% !important",
-        height: "auto !important",
-        maxWidth: "100%",
+        width: "100%",
+        height: "auto",
+        maxWidth: "274px",
       }}
     />
 

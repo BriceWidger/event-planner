@@ -51,7 +51,7 @@ const CountDownClock = () => {
         }}
       >
         <div
-          className="row stop-expanding justify-content-center text-center"
+          className="row mx-0 stop-expanding justify-content-center text-center"
           style={{
             display: "flex",
             justifyContent: "space-evenly",

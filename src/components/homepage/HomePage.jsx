@@ -12,7 +12,7 @@ import HomeFooter from "./footer/Footer";
 
 function HomePage() {
   return (
-    <div className="app-container">
+    <div className="app-container" style={{ overflowX: "hidden" }}>
       <header
         style={{
           display: "flex",

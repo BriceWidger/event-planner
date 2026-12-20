@@ -45,50 +45,48 @@ const KeynoteSpeakers = () => (
                 marginBottom: "70px",
               }}
             >
-              We are extremely excited to showcase the lineup of impressive
-              keynote speakers. Pellentesque ullamcorper tortor ut auctor
-              consequat. Nullam sed nisi massa. Aliquam eget enim nunc. Praesent
-              blandit blandit ornare.
+              Hear from technology leaders sharing practical ideas on building
+              better products, stronger teams, and more resilient systems.
             </p>
           </div>
         </div>
       </div>
-      <section className="row justify-content-center">
+      <section className="row mx-0 justify-content-center">
         <div className="col-md-6 col-lg-3">
           <SpeakerInfo
             imageSrc="https://res.cloudinary.com/eventcreate/image/upload/v1575749661/themes/theme%20assets/speaker2_swuare_n9wd9s.jpg"
             name="Yvonne Butler"
-            role="CEO, ACME"
-            info="Pellentesque ullamcorper tortor ut auctor consequat. Nullam sed nisi massa."
+            role="VP of Engineering, CloudScale"
+            info="Yvonne leads platform engineering teams building reliable, secure cloud systems and helps organizations make infrastructure a lasting advantage."
           />
         </div>
         <div className="col-md-6 col-lg-3">
           <SpeakerInfo
             imageSrc="https://res.cloudinary.com/eventcreate/image/upload/v1575749662/themes/theme%20assets/speaker1_square_wn3ik5.jpg"
             name="Larry Coleman"
-            role="CMO, XYZ, Inc."
-            info="Pellentesque ullamcorper tortor ut auctor consequat. Nullam sed nisi massa."
+            role="Chief Product Officer, Northstar Labs"
+            info="Larry shapes AI-powered collaboration products, with a focus on useful workflows and responsible, accessible design."
           />
         </div>
         <div className="col-md-6 col-lg-3">
           <SpeakerInfo
             imageSrc="https://res.cloudinary.com/eventcreate/image/upload/v1575749661/themes/theme%20assets/speaker3_swuare_ofjsvm.jpg"
             name="Albert Dean"
-            role="FOUNDER, ACME"
-            info="Pellentesque ullamcorper tortor ut auctor consequat. Nullam sed nisi massa."
+            role="Founder and CEO, SignalForge"
+            info="Albert founded SignalForge to help engineering teams understand production systems through clear observability and practical AI-assisted diagnostics."
           />
         </div>
         <div className="col-md-6 col-lg-3">
           <SpeakerInfo
             imageSrc="https://res.cloudinary.com/eventcreate/image/upload/v1575750521/themes/theme%20assets/speaker4_swuare_zxjryd.jpg"
             name="Kurt Young"
-            role="CFO, XYZ, Inc."
-            info="Pellentesque ullamcorper tortor ut auctor consequat. Nullam sed nisi massa."
+            role="CFO, Brightpath Technologies"
+            info="Kurt guides finance and operations at Brightpath, helping high-growth software companies build sustainable business models."
           />
         </div>
       </section>
       <div className="speaker-invitation-container container-fluid p-0 m-0">
-        <div className="row justify-content-center">
+        <div className="row mx-0 justify-content-center">
           <div
             className="col-md-8 col-lg-6 mx-auto text-center"
             style={{
@@ -99,11 +97,9 @@ const KeynoteSpeakers = () => (
           >
             <strong>Interested in speaking at the event?</strong>
             <p className="text-break">
-              Aliquam erat volutpat. Aenean id enim ut nisi consequat venenatis.
-              Phasellus cursus ipsum at nunc placerat auctor. Curabitur lorem
-              arcu, lacinia nec consequat vitae, pellentesque rhoncus sapien.
-              Nunc a eros massa. Phasellus massa enim, egestas quis viverra et,
-              porta eget dui.
+              Have a practical idea, a hard-won lesson, or a fresh perspective
+              to share? We welcome speaker proposals from across the technology
+              community.
             </p>
           </div>
         </div>
