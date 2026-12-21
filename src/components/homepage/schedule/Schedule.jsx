@@ -46,19 +46,19 @@ const Schedule = () => {
           <ScheduleInfo
             time="| &nbsp;&nbsp; 8:00 am"
             title="Coffee and Conversation"
-            description="Nullam lectus nisi, pulvinar vitae blandit dignissim, egestas non eros. Sed vel purus et sapien ornare pulvinar. Aliquam erat volutpat. Mauris nibh dolor, feugiat a ex sit amet, blandit ornare nulla. Proin luctus lorem diam. Proin nec ipsum id quam vulputate tempor. Etiam eleifend vitae urna et rhoncus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia."
+            description="Grab coffee, meet fellow attendees, and compare notes on the technology challenges you're tackling this year."
             style={{ width: "100%" }}
           />
           <ScheduleInfo
             time="| &nbsp;&nbsp; 9:00 am"
             title="Welcome"
-            description="Nullam lectus nisi, pulvinar vitae blandit dignissim, egestas non eros. Sed vel purus et sapien ornare pulvinar. Aliquam erat volutpat. Mauris nibh dolor, feugiat a ex sit amet, blandit ornare nulla. Proin luctus lorem diam. Proin nec ipsum id quam vulputate tempor. Etiam eleifend vitae urna et rhoncus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia."
+            description="Opening remarks introduce the day's program, event details, and ways to connect with the community."
             style={{ width: "100%" }}
           />
           <ScheduleInfo
             time="| &nbsp;&nbsp; 9:30 am"
             title="Keynote: Understanding System Complexity "
-            description="Nullam lectus nisi, pulvinar vitae blandit dignissim, egestas non eros. Sed vel purus et sapien ornare pulvinar. Aliquam erat volutpat. Mauris nibh dolor, feugiat a ex sit amet, blandit ornare nulla. Proin luctus lorem diam. Proin nec ipsum id quam vulputate tempor. Etiam eleifend vitae urna et rhoncus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia."
+            description="Explore practical ways to understand complex systems, improve observability, and respond to incidents with confidence."
             style={{ width: "100%" }}
           />
         </div>

@@ -20,11 +20,8 @@ const FooterContent = () => {
                 maxWidth: "750px",
               }}
             >
-              Integer fermentum tempor quam in hendrerit. Quisque non augue
-              elit. Curabitur at mollis leo. Suspendisse sit amet condimentum
-              tortor. Etiam ac augue non lacus malesuada mollis sit amet id
-              urna. Aenean id euismod sem. Aliquam ante odio, auctor ut
-              fringilla vitae, auctor et purus.
+              Connect with people building the future of technology, exchange
+              practical ideas, and leave with new perspectives for your work.
             </p>
           </div>
         </div>

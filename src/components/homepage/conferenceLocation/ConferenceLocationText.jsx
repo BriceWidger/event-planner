@@ -53,9 +53,8 @@ const ConferenceLocationText = () => {
             paddingBottom: "70px",
           }}
         >
-          Etiam ullamcorper justo quis interdum imperdiet. Praesent bibendum
-          eget erat non gravida. Etiam porta feugiat quam, eu laoreet arcu
-          dignissim convallis. In ut imperdiet mi, quis ornare sem.
+          Join us at WeWork in Chicago for a full day of talks, networking, and
+          conversations with the local technology community.
         </p>
       </div>
     </div>

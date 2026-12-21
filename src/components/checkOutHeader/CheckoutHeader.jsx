@@ -26,19 +26,11 @@ const CheckoutHeader = () => {
         </span>
       </div>
       <div className="d-flex flex-grow-1 justify-content-center">
-        <div
-          className="btn-breadcrumb d-inline-flex align-items-center flex-wrap"
-          style={{
-            cursor: "pointer",
-            "@media (max-width: 768px)": {
-              flexDirection: "column",
-              alignItems: "center",
-            },
-          }}
-        >
-          <Link to="/">
+        <div className="btn-breadcrumb">
+          <Link className="breadcrumb-home" to="/">
             <img
               src="/images/home-icon.png"
+              alt="Home"
               style={{
                 width: "16.6167px",
                 height: "15px",
@@ -52,26 +44,13 @@ const CheckoutHeader = () => {
           ].map((item, index) => (
             <div
               key={index}
-              className={`arrow-${item.label.toLowerCase()}-container d-flex align-items-center justify-content-center`}
+              className={`arrow-${item.label.toLowerCase()}-container breadcrumb-step`}
             >
-              <ArrowDivider
-                style={{
-                  "@media (max-width: 768px)": {
-                    fontSize: "20px",
-                    marginTop: "10px",
-                  },
-                }}
-              />
+              <ArrowDivider />
               <span
                 className={`fw-bold ${
                   getPageStatus(item.path) ? "text-primary" : ""
                 }`}
-                style={{
-                  fontSize: "12px",
-                  "@media (max-width: 768px)": {
-                    fontSize: "12px",
-                  },
-                }}
               >
                 {item.label}
               </span>
