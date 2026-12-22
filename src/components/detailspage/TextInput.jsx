@@ -1,11 +1,12 @@
 // TextInput.jsx
-import React from "react";
+import React, { useId } from "react";
 
 const TextInput = ({ label, name, value, onChange, error, placeholder }) => {
+  const id = useId();
   return (
     <div className="first-last-email-main-containers">
       <label
-        htmlFor={name}
+        htmlFor={id}
         style={{
           fontSize: "16px",
           fontWeight: 700,
@@ -16,6 +17,7 @@ const TextInput = ({ label, name, value, onChange, error, placeholder }) => {
       </label>
       <input
         type="text"
+        id={id}
         name={name}
         value={value}
         onChange={onChange}

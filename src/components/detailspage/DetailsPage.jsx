@@ -13,6 +13,11 @@ const DetailsPage = () => {
 
   const [showDropdown, setShowDropdown] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
+  const [attendee, setAttendee] = useState({
+    firstName: "",
+    lastName: "",
+    email: "",
+  });
 
   useEffect(() => {
     const handleResize = () => {
@@ -113,6 +118,8 @@ const DetailsPage = () => {
             <DetailsForm
               ticketQuantity={ticketQuantity}
               ticketAmount={ticketAmount}
+              attendee={attendee}
+              setAttendee={setAttendee}
             />
             <DetailsOrderSummary
               ticketQuantity={ticketQuantity}
@@ -139,6 +146,8 @@ const DetailsPage = () => {
             <DetailsForm
               ticketQuantity={ticketQuantity}
               ticketAmount={ticketAmount}
+              attendee={attendee}
+              setAttendee={setAttendee}
             />
             <DetailsOrderSummary
               ticketQuantity={ticketQuantity}

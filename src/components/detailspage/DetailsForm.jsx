@@ -5,13 +5,15 @@ import { useNavigate } from "react-router-dom";
 import TextInput from "./TextInput";
 import CompleteRegistrationButton from "./CompleteRegistrationButton";
 
-const DetailsForm = ({ ticketQuantity, ticketAmount }) => {
-  const { register, handleSubmit, errors } = useForm();
-  const [firstName, setFirstName] = useState("");
-  const [lastName, setLastName] = useState("");
-  const [email, setEmail] = useState("");
+const DetailsForm = ({ ticketQuantity, ticketAmount, attendee, setAttendee }) => {
+  const { handleSubmit } = useForm();
+  const { firstName, lastName, email } = attendee;
   const [formErrors, setFormErrors] = useState({});
   const navigate = useNavigate();
+
+  const updateAttendee = (field, value) => {
+    setAttendee((current) => ({ ...current, [field]: value }));
+  };
 
   const onSubmit = async (data) => {
     const newErrors = {};
@@ -87,7 +89,7 @@ const DetailsForm = ({ ticketQuantity, ticketAmount }) => {
               label="First Name"
               name="firstName"
               value={firstName}
-              onChange={(e) => setFirstName(e.target.value)}
+              onChange={(e) => updateAttendee("firstName", e.target.value)}
               error={formErrors.firstName}
               placeholder="First Name"
             />
@@ -100,7 +102,7 @@ const DetailsForm = ({ ticketQuantity, ticketAmount }) => {
               label="Last Name"
               name="lastName"
               value={lastName}
-              onChange={(e) => setLastName(e.target.value)}
+              onChange={(e) => updateAttendee("lastName", e.target.value)}
               error={formErrors.lastName}
               placeholder="Last Name"
             />
@@ -110,7 +112,7 @@ const DetailsForm = ({ ticketQuantity, ticketAmount }) => {
               label="Email Address"
               name="email"
               value={email}
-              onChange={(e) => setEmail(e.target.value)}
+              onChange={(e) => updateAttendee("email", e.target.value)}
               error={formErrors.email}
               placeholder="email@email.com"
             />
